@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seo-agent"
+version = "1.0.0"
+description = "SEO Kanmani — Autonomous AI Agent for Technical SEO, On-Page Optimization, E-E-A-T, AEO, GEO, Competitor Analysis, and Weekly/Monthly Reporting."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+seo-kanmani = "seo_agent.cli:main"
+seo-agent = "seo_agent.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["seo_agent*"]
